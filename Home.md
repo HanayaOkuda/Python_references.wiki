@@ -1,4 +1,4 @@
-* print, loop, if処理 || [[wiki|1. basic]] // [[sample code|https://github.com/HanayaOkuda/Python_references/blob/master/20190422_print-and-loop.ipynb]]
+* print, loop, if処理 || [[wiki|1. basic]] / [[sample code|https://github.com/HanayaOkuda/Python_references/blob/master/20190422_print-and-loop.ipynb]]
 * matplotlibでグラフの作成 || [[wiki|2. matplotlib]] / [[sample code|https://github.com/HanayaOkuda/Python_references/blob/master/20190422_matplotlib.ipynb]]
 * データの読み出し (pythonデフォルト+NumPy) || [[wiki|3. Data read and write]] / [[sample code|https://github.com/HanayaOkuda/Python_references/blob/master/20190513_Data_read-write.ipynb]]
 * NumPyで演算 || [[wiki|4. NumPy]] / [[sample code|https://github.com/HanayaOkuda/Python_references/blob/master/20190429_NumPy.ipynb]]
